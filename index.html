@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<head>
+	<title>Elden Ring Game Web Template</title>
+	<meta  charset="utf-8">
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+	
+</head>
+<body>
+<body onload="alert('Hello Professor! Welcome to my Elden Ring website.')">
+	<div id="page">
+		<div id="header">
+			<a id="logo" href="index.html"><img src="images/logo.png" alt=""></a>
+			<ul class="navigation">
+				<li class="first">
+					<a class="active" href="index.html">Tarnished</a>
+				</li>
+				<li>
+					<a href="about.html">Elden Ring lore</a>
+				</li>
+				<li>
+					<a href="myths.html">Elden Ring Endings</a>
+				</li>
+				<li>
+					<a href="archives.html">Classes</a>
+					
+				</li>
+			</ul>
+		</div>
+		<div id="body">
+		<font color="white"><h2>Tarnished Damage Calculator</h2>
+
+<p>Enter your Strength and Dexterity:</p>
+
+Strength:
+<input id="strength" type="number" placeholder="Strength">
+
+<br><br>
+
+Dexterity:
+<input id="dexterity" type="number" placeholder="Dexterity">
+
+<br><br>
+
+<button onclick="calculateDamage()">Calculate Damage</button>
+
+<p id="damageResult"></p>
+
+<script>
+function calculateDamage() {
+    let strength = document.getElementById("strength").value;
+    let dexterity = document.getElementById("dexterity").value;
+
+    let damage = (strength * 2) + (dexterity * 1.5);
+
+    document.getElementById("damageResult").innerHTML =
+    "Your Tarnished can deal approximately " + damage + " damage!";
+}
+
+</script>
+</font>
+			<div class="featured"> <img src="images/featured-character.jpg" alt="">
+				<div class="section">
+					<h2><a href="index.html">What are Tarnished?</a></h2>
+					<p>
+						In Elden Ring, the Tarnished are the main characters and exiled warriors of the game. Long ago, they lost the golden blessing of the Erdtree and were banished from the Lands Between. When the world's magical order collapsed, this lost blessing mysteriously brought the Tarnished back to life to fix the broken world.
+					</p>
+					<p>
+						 Whenever you fall in battle, you revive at the last Site of Grace you visited. You can absorb magical fragments called Runes from defeated enemies. You use these Runes to level up, get stronger, and buy better gear.
+					</p>
+					<a class="readmore" href="https://eldenring.fandom.com/wiki/Tarnished">&nbsp;</a> </div>
+				<span>&nbsp;</span> </div>
+			<div id="content">
+				<p>
+					Anastasia, known as "The Ogress", is a Recusant carrying an oversized Butchering Knife infused with sacred power. A prolific killer, she dresses like a Finger Maiden to lure Tarnished and consume their flesh.She has golden hair and bright yellow eyes. Her face is burned.
+				</p>
+				<p>
+				Okina (meaning "Old Man" in Japanese) is a great swordsman from the Land of Reeds whose nickname came from the wooden mask that depicts an old man baring his teeth.He had several disciples in a group called the White Reeds, 
+combatants who seek proper deaths won honorably through hard-fought combat. The head disciples of Okina were called the Inaba.This eventually led him to Mohg, Lord of Blood, and, when Mohg first felt Okina's sword, and madness, upon his flesh, he had a proposal: to offer Okina the life of a demon, whose thirst would never go unsated.
+				</p>
+				<p>
+					
+				</p>
+			</div>
+			<div id="sidebar"> <a class="readmore" href="archives.html">&nbsp;</a>
+				<ul class="connect">
+					<li>
+						Exciting content here:
+					</li>
+					<li>
+						<a class="twitter" href="https://x.com/ELDENRING?lang=en">&nbsp;</a>
+					</li>
+					<li>
+						<a class="facebook" href="https://www.facebook.com/ELDENRINGOFFICIAL/">&nbsp;</a>
+					</li>
+					<li>
+						<a class="googleplus" href="https://www.eldenring.jp/index.html">&nbsp;</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div id="footer">
+			<ul>
+				<li>
+					<a href="about.html" class="video">&nbsp;</a>
+					<p>
+						For more lore according to the story, click here to view the next page which will further discuss about Marika.
+					</p>
+				</li>
+				<li>
+					<a href="myths.html" class="myths">&nbsp;</a>
+					<p>
+						This page is for the 6 different endings you can acquire in the game. 
+					</p>
+				</li>
+				<li class="last">
+					<a href="archives.html" class="archives">&nbsp;</a>
+					<p>
+						This website will for dicussing diferent class of charaters you can choose before playing the game.
+					</p>
+				</li>
+			</ul>
+			<span><font size = "20">Asim Gaire (25229526)(105)<br	 <br>
+			<a href="https://freewebsitetemplates.com/preview/fantasygamewebtemplate/index.html"> Original source Template</a></font> </span> </div>
+			
+	</div>
+</body>
+</html>
